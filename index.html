@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projet html</title>
+</head>
+<body>
+
+    <!-- Barre de navigation (Navbar) -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#work">Work</a> |
+        <a href="#resume">Resume</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Section HOME -->
+    <section id="home">
+        <h1>Bienvenue sur ma page</h1>
+        <p>Ceci est la section d'accueil. Utilise la navigation pour découvrir les autres sections.</p>
+    </section>
+
+    <hr>
+
+    <!-- Section ABOUT avec formulaire -->
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <p>Laisse-moi un message pour me parler de toi :</p>
+        
+        <!-- Formulaire ABOUT -->
+        <form>
+            <label for="name-about">Ton prénom :</label>
+            <input type="text" id="name-about" name="name" placeholder="Ex: Jean"><br><br>
+            
+            <label for="message-about">Ton message :</label><br>
+            <textarea id="message-about" name="message" rows="4" cols="50" placeholder="Parle-moi de toi..."></textarea><br><br>
+            
+            <input type="submit" value="Envoyer">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Section WORK avec formulaire -->
+    <section id="work">
+        <h2>Mon travail</h2>
+        <p>Tu as une question sur mon travail ? Contacte-moi via ce formulaire :</p>
+        
+        <!-- Formulaire WORK -->
+        <form>
+            <label for="name-work">Ton nom :</label>
+            <input type="text" id="name-work" name="name" placeholder="Ton nom"><br><br>
+            
+            <label for="email-work">Ton email :</label>
+            <input type="email" id="email-work" name="email" placeholder="exemple@email.com"><br><br>
+            
+            <label for="project-type">Type de projet :</label>
+            <select id="project-type" name="project-type">
+                <option value="web">Site web</option>
+                <option value="mobile">Application mobile</option>
+                <option value="design">Design</option>
+                <option value="autre">Autre</option>
+            </select><br><br>
+            
+            <input type="submit" value="Envoyer">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Section RESUME avec formulaire -->
+    <section id="resume">
+        <h2>Mon CV</h2>
+        <p>Tu veux postuler ? Envoie-moi ton CV :</p>
+        
+        <!-- Formulaire RESUME -->
+        <form>
+            <label for="name-resume">Ton nom complet :</label>
+            <input type="text" id="name-resume" name="fullname" placeholder="Prénom Nom"><br><br>
+            
+            <label for="email-resume">Ton email :</label>
+            <input type="email" id="email-resume" name="email" placeholder="exemple@email.com"><br><br>
+            
+            <label for="cv">Télécharge ton CV (PDF) :</label>
+            <input type="file" id="cv" name="cv" accept=".pdf"><br><br>
+            
+            <input type="submit" value="Envoyer ma candidature">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Section CONTACT avec formulaire -->
+    <section id="contact">
+        <h2>Contacte-moi</h2>
+        <p>Utilise ce formulaire pour m'envoyer un message :</p>
+        
+        <!-- Formulaire CONTACT -->
+        <form>
+            <label for="name-contact">Ton nom :</label>
+            <input type="text" id="name-contact" name="name" placeholder="Ton nom" required><br><br>
+            
+            <label for="email-contact">Ton email :</label>
+            <input type="email" id="email-contact" name="email" placeholder="exemple@email.com" required><br><br>
+            
+            <label for="message-contact">Ton message :</label><br>
+            <textarea id="message-contact" name="message" rows="4" cols="50" placeholder="Écris ton message ici..." required></textarea><br><br>
+            
+            <label>Sexe :</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Homme</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Femme</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Autre</label><br><br>
+            
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Je souhaite recevoir la newsletter</label><br><br>
+            
+            <input type="submit" value="Envoyer le message">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Pied de page (Footer) avec liens vers toutes les sections -->
+    <footer>
+        <h3>footer</h3>
+        <p>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#work">Work</a> |
+            <a href="#resume">Resume</a> |
+            <a href="#contact">Contact</a>
+        </p>
+        
+    </footer>
+
+</body>
+</html>
